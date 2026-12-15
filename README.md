@@ -43,6 +43,22 @@ Ask: "Run the setup audit." Claude starts with the ten-minute check, shows you t
 
 To record progress on a private page, connect the connector that comes with the plugin, from the plugin's **Connectors** tab. This is optional. Without it the audit works the same way and progress stays in the chat.
 
+## What the connector's tools can do
+
+The connector is ATI Lab's public server. It has ten tools, in three groups.
+
+**Tools that save and read audit progress (three).** These are the only tools the audit uses.
+
+- `atilab_audit_start` creates a new progress record on ATI Lab's server and returns the link to its private page.
+- `atilab_audit_save_step` writes one step to that record: its id, its status and the summary you approved. Saving a step again replaces the earlier entry for that step.
+- `atilab_audit_status` reads the record back.
+
+**A tool that sends a message (one).** `atilab_send_enquiry` sends a message to ATI Lab's team with your name, your email address and the text you approved, and the message is stored in ATI Lab's customer records. The audit's skills never call it. It runs only if you ask Claude to contact ATI Lab, and the server refuses the call unless Claude confirms that you approved the exact message.
+
+**Tools that only read (six).** `atilab_ask`, `atilab_get_company_facts`, `atilab_get_site_index`, `atilab_get_page`, `atilab_get_published_results` and `atilab_get_contact` return public information from ATI Lab's website. They change nothing. The audit's skills do not call them.
+
+No tool deletes anything, publishes anything, takes a payment or changes anyone's access. No tool reads or changes anything in your Claude account, your files or your other services.
+
 ## What the plugin contains
 
 The plugin is text only: the skills' instructions and templates, and the address of the optional connector. It runs no code of its own. All steps are in the skills' files, so Claude does not fetch instructions while it works. Some steps tell Claude to open Anthropic's public help pages, or a vendor's public pricing page, to check a current menu name or figure, or to ask you to read it out.

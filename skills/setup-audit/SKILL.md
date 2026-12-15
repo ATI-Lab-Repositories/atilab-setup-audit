@@ -102,7 +102,7 @@ Each finished step gets a summary of what was found, decided or built.
 
 Progress recording is optional. The audit works fully without it.
 
-**If the tools `atilab_audit_start`, `atilab_audit_save_step` and `atilab_audit_status` are available**, they come from the connector bundled with this plugin. They do one thing: save and read the progress of an audit run.
+**If the tools `atilab_audit_start`, `atilab_audit_save_step` and `atilab_audit_status` are available**, they come from the connector bundled with this plugin. They do one thing: save and read the progress of an audit run. The same connector has other tools: six that read ATI Lab's public website and one, `atilab_send_enquiry`, that sends a message to ATI Lab. The audit never calls any of them.
 
 - `atilab_audit_start` creates a run and returns the link to a private progress page. Call it only after the person has agreed to record progress. Give them the link.
 - `atilab_audit_save_step` records one step: its id, its status and the approved summary. Call it once per step, after the person has approved the summary.
