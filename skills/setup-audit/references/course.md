@@ -44,7 +44,7 @@ Outcome: A list of findings, each marked easy, medium or hard, and the order to 
 
 Outcome: A company context file, tidy projects, one page of usage rules and a way to bring people on. About 45 minutes. Steps are in `../workspace-foundations/references/foundations.md`, part of the `workspace-foundations` skill.
 
-- `foundations.context` Write and install the company context file
+- `foundations.context` Write the company context file and put it in place
 - `foundations.projects` Merge tiny projects and take changing data out of project files
 - `foundations.rules` Write the usage rules, set approvals for write actions and a spend cap
 - `foundations.onboarding` Name a champion, plan 1:1 sessions and choose the first skill people start on

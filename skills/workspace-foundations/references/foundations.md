@@ -13,7 +13,7 @@ Official pages to check during this module if a menu name does not match:
 - Usage credits and spend limits: the Claude Help Center article "Manage usage credits for team and seat based enterprise plans"
 - What uses up a person's allowance: the Claude Help Center article "Usage limit best practices"
 
-## foundations.context: Write and install the company context file
+## foundations.context: Write the company context file and put it in place
 
 ### Ask
 
@@ -95,7 +95,7 @@ Last reviewed: [date] by [role]. Review every three months.
 - Anything not covered here: [role or shared inbox]
 ```
 
-Show the full draft, apply changes and show it again until the person approves. Then install it:
+Show the full draft, apply changes and show it again until the person approves. Then put it in place:
 
 1. **Master copy.** The person saves the approved file somewhere the company controls, such as a shared drive. Create the file for them if you can.
 2. **Project instructions.** In the Claude app: open **Projects**, open the team's project or choose **+ New Project**, choose **Set project instructions**, paste the whole file, choose **Save instructions**. Project instructions apply only to chats inside that project, so the file goes into each project the team uses. Do the main one now and list the others.
@@ -108,7 +108,7 @@ Run one quick test. In a new chat inside that project, the person asks a real qu
 
 - The person has read and approved the whole file, and it holds no client names, personal data or credentials.
 - A master copy is saved where the company controls it.
-- The file is installed as instructions in at least one project the team really uses, and other projects that need it are listed.
+- The file is in place as instructions in at least one project the team really uses, and other projects that need it are listed.
 - One real question, asked in a new chat in that project, was answered using the company's words and rules.
 
 ### Mark blocked when
@@ -121,7 +121,7 @@ A few answers marked `TO DECIDE:` do not block the step.
 
 ### Summary to report
 
-State that the file exists, where it is installed and the test result. Do not include any text from the file. Example: "Context file written and approved, about one page, saved as instructions in one shared project. Test question answered correctly. Two items still to decide; two more projects listed."
+State that the file exists, where it is in place and the test result. Do not include any text from the file. Example: "Context file written and approved, about one page, saved as instructions in one shared project. Test question answered correctly. Two items still to decide; two more projects listed."
 
 ## foundations.projects: Merge tiny projects and take changing data out of project files
 

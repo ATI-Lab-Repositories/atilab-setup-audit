@@ -6,7 +6,7 @@ Outcome: One skill built from a senior person's own method, an owner for it and 
 
 A skill is a small folder of written instructions that Claude loads when a matching task comes up. A plugin is a package that bundles several skills, and sometimes connectors, so a team gets them together.
 
-The skills that last are the ones written from how the company's own best people do the work. In three teams we observed, more than 85% of the skills taken from online libraries were dropped, and the skills built from the team's own know-how were the ones used most and rated best. So this module does not go looking for skills to install. It lists what is there, finds the procedures that matter, builds one skill with a senior person's real example, and sets up who looks after skills from now on.
+The skills that last are the ones written from how the company's own best people do the work. In three teams we observed, more than 85% of the skills taken from online libraries were dropped, and the skills built from the team's own know-how were the ones used most and rated best. So this module does not go looking for skills to add. It lists what is there, finds the procedures that matter, builds one skill with a senior person's real example, and sets up who looks after skills from now on.
 
 Building a skill is easy. Keeping many skills organised for several teams is harder, and the last step says where that starts.
 
@@ -190,7 +190,7 @@ Show the full `SKILL.md` and each reference file. Apply the senior person's chan
 ### Done when
 
 - `SKILL.md` and its reference files exist and the senior person, or the person on their behalf, has approved them.
-- The skill is installed in at least one place and loaded from a natural request.
+- The skill is in place in at least one location and loaded from a natural request.
 - On the second example, the result would be used after light edits.
 - Time per run before and after is recorded.
 
@@ -222,7 +222,7 @@ State what kind of procedure the skill covers, the test result and the time esti
 **Update route.** Skills drift when copies are passed around and edited separately. Pick one route so everyone always has the same version. Check the organisation pages listed at the top of this module before you describe the steps; they change.
 
 - **One maintainer.** One person, often an executive or the champion, keeps the master copy of every skill and is the only one who publishes. On Team and Enterprise plans an owner can provide a skill to everyone from the organisation settings page for plugins and skills, and a person can submit their own skill with **Publish to org**; an owner can require review of each submission. This suits a small number of skills. It is easy.
-- **A plugin marketplace on GitHub.** A marketplace here is a GitHub repository that lists the company's plugins, with one plugin per team holding that team's skills. An owner connects the repository once under the organisation's plugin settings, on the **Marketplaces** tab. When this module was written, the repository had to be private or internal, an update reached members after a change with a new plugin version was merged, and each plugin could be set as installed for everyone, available to install, required or hidden. Each team's owner proposes changes; one person approves them. This suits many skills across several teams. Setting up the repository and the plugins is a technical job.
+- **A plugin marketplace on GitHub.** A marketplace here is a GitHub repository that lists the company's plugins, with one plugin per team holding that team's skills. An owner connects the repository once under the organisation's plugin settings, on the **Marketplaces** tab. When this module was written, the repository had to be private or internal, an update reached members after a change with a new plugin version was merged, and each plugin could be set as on for everyone, available to add, required or hidden. Each team's owner proposes changes; one person approves them. This suits many skills across several teams. Setting up the repository and the plugins is a technical job.
 
 Say which route fits now. One maintainer is the right start for most companies. Move to the marketplace when there are more skills than one person can keep in their head, or when teams need different sets.
 

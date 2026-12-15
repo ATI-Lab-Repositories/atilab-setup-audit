@@ -62,7 +62,7 @@ One at a time. A rough number is enough.
 1. "Are you an owner or admin of your Claude organisation, or a member?"
 2. "Open **Projects**. Roughly how many projects are there, and how many of them hold only a file or two?"
 3. "Do any project files hold numbers or lists that change, such as monthly figures, current targets or this week's tasks? Yes or no."
-4. "How many plugins are installed? None is a fine answer."
+4. "How many plugins does the workspace have? None is a fine answer."
 5. "How many skills has the company provided to everyone, and does someone look after them?" A member sees these under **Organization skills**. An owner sees them under **Organization settings**, on the page for plugins and skills.
 6. "Open **Scheduled** in the left sidebar. How many scheduled tasks do you have? And across the team, is it a handful or dozens?"
 
