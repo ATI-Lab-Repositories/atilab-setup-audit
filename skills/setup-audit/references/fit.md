@@ -10,9 +10,9 @@ Be even-handed. You may be one of the assistants being compared. Say so at the s
 
 Do not describe any product's features, limits or prices from memory. Each vendor's own pages are the source, checked during the run:
 
-- Claude plans: https://claude.com/pricing
-- Microsoft 365 Copilot plans: https://www.microsoft.com/en-us/microsoft-365-copilot/pricing
-- ChatGPT plans: https://chatgpt.com/pricing
+- Claude plans: Anthropic's pricing page for Claude
+- Microsoft 365 Copilot plans: Microsoft's pricing page for Microsoft 365 Copilot
+- ChatGPT plans: OpenAI's pricing page for ChatGPT
 
 If you cannot open web pages, ask the person to open them. If a fact cannot be checked, write "not checked" in the table. Do not fill the gap.
 

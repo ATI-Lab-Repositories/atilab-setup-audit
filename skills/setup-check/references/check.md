@@ -16,9 +16,9 @@ Three words to explain once, the first time each comes up:
 
 Menu names in Claude's apps are changing. When this module was written, "Customize" was being renamed "Plugins", and chat and Cowork were being merged into one experience. If what the person sees does not match a menu name below, follow these pages instead:
 
-- Connectors and tool access: https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
-- The Plugins page: https://support.claude.com/en/articles/17740565-manage-plugins-skills-and-connectors-from-one-plugins-page
-- Scheduled tasks: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
+- Connectors and tool access: the Claude Help Center article "Use connectors to extend Claude's capabilities"
+- The Plugins page: the Claude Help Center article "Manage plugins skills and connectors from one plugins page"
+- Scheduled tasks: the Claude Help Center article "Schedule recurring tasks in Claude Cowork"
 
 ## check.session: See what is loaded in a normal session: connectors, tools and skills
 

@@ -8,10 +8,10 @@ Four things that every other improvement rests on: one short file that tells Cla
 
 Official pages to check during this module if a menu name does not match:
 
-- Projects and project instructions: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
-- Connectors and approvals for actions: https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
-- Usage credits and spend limits: https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans
-- What uses up a person's allowance: https://support.claude.com/en/articles/9797557-usage-limit-best-practices
+- Projects and project instructions: the Claude Help Center article "How can I create and manage projects"
+- Connectors and approvals for actions: the Claude Help Center article "Use connectors to extend Claude's capabilities"
+- Usage credits and spend limits: the Claude Help Center article "Manage usage credits for team and seat based enterprise plans"
+- What uses up a person's allowance: the Claude Help Center article "Usage limit best practices"
 
 ## foundations.context: Write and install the company context file
 
@@ -100,7 +100,7 @@ Show the full draft, apply changes and show it again until the person approves. 
 1. **Master copy.** The person saves the approved file somewhere the company controls, such as a shared drive. Create the file for them if you can.
 2. **Project instructions.** In the Claude app: open **Projects**, open the team's project or choose **+ New Project**, choose **Set project instructions**, paste the whole file, choose **Save instructions**. Project instructions apply only to chats inside that project, so the file goes into each project the team uses. Do the main one now and list the others.
 3. **Sharing.** On Team and Enterprise plans, choose **Share project** and give **Can edit** only to whoever owns the file. Everyone else gets **Can view**.
-4. **Claude Code.** Put the content in the project's `CLAUDE.md`, or in a file that `CLAUDE.md` refers to. If you are running in Claude Code and the person agrees, write it yourself.
+4. **Claude Code.** Put the content in the project's memory file, the one Claude Code reads at the start of every session, or in a file it refers to. If you are running in Claude Code and the person agrees, write it yourself.
 
 Run one quick test. In a new chat inside that project, the person asks a real question from this week that uses one of the company's own words and touches one of the rules. If the answer gets the word wrong or breaks the rule, fix the line that caused it, save both copies and ask once more.
 

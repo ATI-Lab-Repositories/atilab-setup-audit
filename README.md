@@ -39,38 +39,13 @@ Ask for the job in your own words. Claude loads the matching skill. For example:
 
 Ask: "Run the setup audit." Claude starts with the ten-minute check, shows you the findings, agrees the order with you and then works through the modules. You can stop after any step and continue later.
 
-### Installing
+### Recording progress
 
-**In the Claude app or Cowork.** Add the plugin from the plugins page (**Customize > Plugins**, named **Plugins** in the newer layout). To record progress on a private page, connect the bundled connector from the plugin's **Connectors** tab. This is optional.
+To record progress on a private page, connect the connector that comes with the plugin, from the plugin's **Connectors** tab. This is optional. Without it the audit works the same way and progress stays in the chat.
 
-**In Claude Code, from this repository.**
+## What the plugin contains
 
-```text
-/plugin install atilab-setup-audit --marketplace ATI-Lab-Repositories/atilab-setup-audit
-```
-
-**In Claude Code, from a local copy.** From the folder that contains this one:
-
-```bash
-claude --plugin-dir ./atilab-setup-audit
-```
-
-Then run `/atilab-setup-audit:setup-audit`, or one skill such as `/atilab-setup-audit:setup-check`, or ask in plain words.
-
-**One skill without the plugin.** Each of the six standalone skills is a self-contained folder under `skills/`. Zip one folder with the folder itself at the top level and upload it as a skill. `setup-audit` is not self-contained: it reads the other skills' files, so it needs the whole plugin.
-
-## What is in this folder
-
-```text
-.claude-plugin/plugin.json                 the plugin manifest
-.mcp.json                                  the optional progress connector
-skills/setup-audit/SKILL.md                how Claude runs the whole audit
-skills/setup-audit/references/             the course index, and the plan and fit steps
-skills/<skill>/SKILL.md                    one per standalone skill
-skills/<skill>/references/<module>.md      that skill's steps, with templates
-```
-
-The plugin is Markdown and JSON only. It contains no scripts, hooks or executables. All steps are in the skills' files; Claude does not download instructions at run time. Some steps tell Claude to open Anthropic's public help pages, or a vendor's public pricing page, to check a current menu name or figure, or to ask you to read it out.
+The plugin is text only: the skills' instructions and templates, and the address of the optional connector. It runs no code of its own. All steps are in the skills' files, so Claude does not fetch instructions while it works. Some steps tell Claude to open Anthropic's public help pages, or a vendor's public pricing page, to check a current menu name or figure, or to ask you to read it out.
 
 ## What is stored
 
@@ -81,7 +56,7 @@ With the connector, and only after you agree to record progress in the whole aud
 - a random run id, the starting question you chose, and the times the run was created and last updated;
 - for each finished step: its id, its status (`done`, `skipped` or `blocked`) and a summary of at most 400 characters.
 
-Claude shows you every summary before it is sent. Summaries say what was found, decided or built in one or two sentences. They must not contain names, client details, credentials, text from your documents or anything a connector returned, and the service strips email addresses from them. The run record holds no name, email address or account. The connector's server also keeps ordinary request logs, as described in the privacy policy. Anyone who has the link to the progress page can see it, so treat the link as private. Runs are deleted 90 days after their last update.
+Claude shows you every summary before it is sent. Summaries say what was found, decided or built in one or two sentences. They must not contain names, client details, passwords or other secrets, text from your documents or anything a connector returned, and the service strips email addresses from them. The run record holds no name, email address or account. The connector's server also keeps ordinary request logs, as described in the privacy policy. Anyone who has the link to the progress page can see it, so treat the link as private. Runs are deleted 90 days after their last update.
 
 The files you make during the audit (the context file, skills, rules, plans, specs) stay with you. They are never sent to the connector.
 
@@ -91,7 +66,7 @@ Privacy policy: https://www.atilab.io/privacy
 
 ## Troubleshooting
 
-- **Claude does not start.** Name the skill: "Run the setup audit", or "Run the setup check". In Claude Code, use `/atilab-setup-audit:setup-audit`.
+- **Claude does not start.** Name the skill: "Run the setup audit", or "Run the setup check".
 - **No progress page.** The connector is not connected, you declined recording, or you are using one skill on its own. The work is the same; progress stays in the chat.
 - **A step is marked blocked.** Claude could not finish it with you, usually because a setting needs an owner, or because the work needs someone technical. The step says what is needed and what kind of person can do it.
 - **Menu names differ from the steps.** Claude's apps change. Each module names the official help page to follow instead.

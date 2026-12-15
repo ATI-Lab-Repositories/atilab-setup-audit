@@ -12,10 +12,10 @@ You will not ask for any passwords, keys or tokens in this module.
 
 Official pages to check during this module:
 
-- Connectors, tool access and permissions: https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities
-- Tool access modes: https://support.claude.com/en/articles/13730515-manage-claude-s-tool-access
-- Custom connectors: https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp
-- What uses up a person's allowance: https://support.claude.com/en/articles/9797557-usage-limit-best-practices
+- Connectors, tool access and permissions: the Claude Help Center article "Use connectors to extend Claude's capabilities"
+- Tool access modes: the Claude Help Center article "Manage Claude's tool access"
+- Custom connectors: the Claude Help Center article "Get started with custom connectors using remote MCP"
+- What uses up a person's allowance: the Claude Help Center article "Usage limit best practices"
 
 Menu names below were checked against those pages when this module was written. "Customize" is being renamed "Plugins". If the person sees something different, follow the help page.
 

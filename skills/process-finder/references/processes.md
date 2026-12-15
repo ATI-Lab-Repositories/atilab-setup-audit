@@ -12,9 +12,9 @@ This module ends with a written spec for the first process. Writing the spec is 
 
 Official pages to check during this module:
 
-- Scheduled tasks: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
-- What uses up a person's allowance: https://support.claude.com/en/articles/9797557-usage-limit-best-practices
-- Usage credits and spend limits: https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans
+- Scheduled tasks: the Claude Help Center article "Schedule recurring tasks in Claude Cowork"
+- What uses up a person's allowance: the Claude Help Center article "Usage limit best practices"
+- Usage credits and spend limits: the Claude Help Center article "Manage usage credits for team and seat based enterprise plans"
 
 ## processes.schedules: Count scheduled tasks and the recurring work a person still has to start
 
@@ -76,7 +76,7 @@ Limits are usually caused by how the work is set up, not by too few seats. Check
 | Very long conversations instead of a new chat per task | | Start a new chat for each task | easy | here |
 | Large or unused files in the project | | Remove files nobody uses; keep changing data out | easy | `foundations` |
 | The same long instructions retyped, no skill | | Build a skill from the senior person's method | easy | `skills` |
-| No shared way of working: everyone prompts differently | | Standardise with skills and plugins; for long multi-part jobs, split the work between sub-agents where the tool supports it | medium | `skills` |
+| No shared way of working: everyone prompts differently | | Standardise with skills and plugins; for long multi-part jobs, split the work into separate parts where the tool supports it | medium | `skills` |
 | The most capable model used for routine work | | Use a lighter model for routine work | easy | here |
 | Recurring processes run by hand or as scheduled tasks on one person's account | | Move them out of the chat | medium to hard | this module |
 

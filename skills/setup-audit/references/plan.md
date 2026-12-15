@@ -8,10 +8,10 @@ This module answers one question: which Claude plan, and how many seats of which
 
 Prices, seat limits and plan features change. Do not use numbers from memory or from this file. Read them during the run from Anthropic's own pages:
 
-- Plans and prices: https://claude.com/pricing
-- Team plan: https://support.claude.com/en/articles/9266767-what-is-the-team-plan
-- Enterprise plan: https://support.claude.com/en/articles/9797531-what-is-the-enterprise-plan
-- Usage credits and spend limits: https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans
+- Plans and prices: Anthropic's pricing page for Claude
+- Team plan: the Claude Help Center article "What is the team plan"
+- Enterprise plan: the Claude Help Center article "What is the enterprise plan"
+- Usage credits and spend limits: the Claude Help Center article "Manage usage credits for team and seat based enterprise plans"
 
 If you cannot open web pages, ask the person to open the pricing page and read you the figures. Write down the date you checked.
 
@@ -75,7 +75,7 @@ State the number of users by use level and the required controls. Example: "22 u
 
 ### Do
 
-1. Read today's figures from https://claude.com/pricing and the plan pages. For each plan still in play, record the seat types and what each includes, the price per seat for monthly and annual billing, the minimum and maximum number of seats, and how usage beyond the included amount is charged.
+1. Read today's figures from Anthropic's pricing page for Claude and the plan pages. For each plan still in play, record the seat types and what each includes, the price per seat for monthly and annual billing, the minimum and maximum number of seats, and how usage beyond the included amount is charged.
 2. Check that the seat count fits inside each plan's minimum and maximum. A plan the company does not fit is out; say so.
 3. Work out the cost for each plan that fits. Where a plan has more than one seat type, put heavy users on the higher seat and everyone else on the standard seat, and show a second version with everyone on the standard seat. Where a plan charges a seat fee plus usage, show the seat fee as a firm number and the usage as an estimated range, and say that the range is a guess until there is a month of real data.
 4. Prices are usually shown before tax and can differ by region. Point the person to the price in their own account before they buy.

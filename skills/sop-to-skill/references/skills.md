@@ -12,11 +12,11 @@ Building a skill is easy. Keeping many skills organised for several teams is har
 
 Official pages to check during this module:
 
-- How to create custom skills: https://support.claude.com/en/articles/12512198-how-to-create-custom-skills
-- Using, sharing and publishing skills: https://support.claude.com/en/articles/12512180-use-skills-in-claude
-- Providing skills to the whole organisation: https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization
-- Managing plugins for the organisation: https://support.claude.com/en/articles/13837433-manage-plugins-for-your-organization
-- Skill format reference: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
+- How to create custom skills: the Claude Help Center article "How to create custom skills"
+- Using, sharing and publishing skills: the Claude Help Center article "Use skills in Claude"
+- Providing skills to the whole organisation: the Claude Help Center article "Provision and manage skills for your organization"
+- Managing plugins for the organisation: the Claude Help Center article "Manage plugins for your organization"
+- Skill format reference: the "Agent Skills overview" page in Anthropic's developer documentation
 
 Menu names are changing: "Customize" is being renamed "Plugins", and the organisation page "Plugins & skills" is becoming part of a "Plugins" group. If the person sees something different from the steps below, follow the pages above.
 
@@ -175,7 +175,7 @@ If any of these is missing, ask for it. Do not invent content.
 
 Show the full `SKILL.md` and each reference file. Apply the senior person's changes.
 
-**Produce the files yourself.** If you can create files in this session, make the folder, then a zip with the folder itself at the top level, and give the person the zip. All they do is upload it: in the Claude app, under **Customize > Skills**, choose **+**, then **Create skill**, then **Upload a skill**, and switch it on. Skills need code execution and file creation to be turned on. In Claude Code, save the folder under `.claude/skills/` in the project or `~/.claude/skills/` for one person; write the files yourself if the person agrees.
+**Produce the files yourself.** If you can create files in this session, make the folder, then a zip with the folder itself at the top level, and give the person the zip. All they do is upload it: in the Claude app, under **Customize > Skills**, choose **+**, then **Create skill**, then **Upload a skill**, and switch it on. Skills need code execution and file creation to be turned on. In Claude Code, save the folder in the project's skills folder, or in the person's own skills folder for one person; write the files yourself if the person agrees.
 
 **Fallback, if you cannot create files.** Give the person the content of each file in a code block, with its file name. They create a folder named exactly as the skill, save `SKILL.md` inside it, save the reference files in a `references` folder inside that, compress the folder into a zip so the folder is the top level, and upload the zip as above.
 
